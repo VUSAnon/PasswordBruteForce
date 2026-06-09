@@ -1,0 +1,12 @@
+## Build results
+[Bb]in/
+[Oo]bj/
+*.user
+.vs/
+
+## Logs produced at runtime
+performance_log.txt
+
+## OS files
+.DS_Store
+Thumbs.db
